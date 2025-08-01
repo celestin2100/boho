@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 15 Sperm-Boosting Foods for Men</title>
+    <meta name="description" content="A complete guide to scientifically supported foods like oysters, walnuts, and spinach that can increase sperm count, motility, and overall male fertility.">
+    <meta name="keywords" content="sperm boosting foods, increase sperm count, male fertility, testosterone, motility, semen quality">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Light Theme (Default) */
+            --font-primary: 'Playfair Display', serif;
+            --font-secondary: 'Poppins', sans-serif;
+            --color-bg: #f9f5f3;
+            --color-text: #4a4a4a;
+            --color-heading: #333;
+            --color-accent: #a78a7f;
+            --color-card-bg: #ffffff;
+            --color-border: #eee;
+            --shadow-color: rgba(0, 0, 0, 0.05);
+
+            /* Dark Theme */
+            --color-bg-dark: #1f1f1f;
+            --color-text-dark: #d1d1d1;
+            --color-heading-dark: #ffffff;
+            --color-accent-dark: #c6ac9c;
+            --color-card-bg-dark: #2a2a2a;
+            --color-border-dark: #3a3a3a;
+            --shadow-color-dark: rgba(0, 0, 0, 0.2);
+        }
+
+        /* Dark Mode Toggle */
+        body[data-theme="dark"] {
+            --color-bg: var(--color-bg-dark);
+            --color-text: var(--color-text-dark);
+            --color-heading: var(--color-heading-dark);
+            --color-accent: var(--color-accent-dark);
+            --color-card-bg: var(--color-card-bg-dark);
+            --color-border: var(--color-border-dark);
+            --shadow-color: var(--shadow-color-dark);
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: var(--font-secondary);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.7;
+            margin: 0;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            color: var(--color-heading);
+            line-height: 1.2;
+        }
+        
+        /* Header */
+        .header {
+            padding: 2.5rem 1rem;
+            text-align: center;
+            border-bottom: 1px solid var(--color-border);
+            position: relative;
+        }
+
+        .site-title {
+            font-size: 2.8rem;
+            margin: 0;
+            color: var(--color-accent);
+        }
+
+        #theme-toggle {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: none;
+            border: 1px solid var(--color-border);
+            color: var(--color-text);
+            font-size: 1.2rem;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        #theme-toggle:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+        
+        /* Masonry Grid Layout */
+        .container { padding: 20px; }
+        .masonry-grid {
+            column-count: 3;
+            column-gap: 20px;
+        }
+        @media (max-width: 1024px) { .masonry-grid { column-count: 2; } }
+        @media (max-width: 640px) { .masonry-grid { column-count: 1; } }
+
+        .grid-item {
+            break-inside: avoid;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px var(--shadow-color);
+            background-color: var(--color-card-bg);
+            transition: all 0.3s ease;
+        }
+        
+        /* Lazy Loading Images */
+        .grid-item img {
+            display: block;
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+        }
+
+        /* Blog Content Features: Course Styling */
+        .course-section { padding: 25px 30px; }
+        .course-section h2 {
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            border-bottom: 2px solid var(--color-accent);
+            padding-bottom: 0.5rem;
+            margin: 0 0 1rem 0;
+        }
+        .course-section h3 {
+            font-size: 1.1rem;
+            color: var(--color-heading);
+            margin: 1.2rem 0 0.3rem 0;
+        }
+        .course-section p, .course-section li { font-size: 0.95rem; }
+        .course-section ol, .course-section ul { padding-left: 20px; margin: 0; }
+        .course-section strong { color: var(--color-heading); }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+            color: #888;
+            border-top: 1px solid var(--color-border);
+            margin-top: 2rem;
+        }
+
+        /* Image Lightbox Gallery */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.92);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+        }
+        .lightbox .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 3rem;
+            cursor: pointer;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+        .lightbox .close-btn:hover { opacity: 1; }
+        .lightbox img {
+            max-width: 90vw;
+            max-height: 90vh;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="site-title">🥬 Top 15 Sperm-Boosting Foods for Men</h1>
+        <button id="theme-toggle" aria-label="Toggle dark/light mode"><span id="theme-icon">🌙</span></button>
+    </header>
+
+    <main class="container">
+        <div class="masonry-grid" id="gallery-container"></div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Health & Lifestyle Guides. All rights reserved.</p>
+    </footer>
+
+    <div id="image-lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img id="lightbox-image" src="" alt="Enlarged image">
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const galleryContainer = document.getElementById('gallery-container');
+            const lightbox = document.getElementById('image-lightbox');
+            const lightboxImage = document.getElementById('lightbox-image');
+            const closeBtn = lightbox.querySelector('.close-btn');
+            const themeToggle = document.getElementById('theme-toggle');
+            const themeIcon = document.getElementById('theme-icon');
+
+            // --- DATA ---
+            const imageUrls = [
+                "https://i.pinimg.com/736x/bb/e4/e0/bbe4e0c3ae1c93f6ccf476bc7b06e831.jpg", "https://i.pinimg.com/736x/c1/8b/5d/c18b5df86e647a322c08294313e8a2d0.jpg", "https://i.pinimg.com/1200x/6c/51/9a/6c519a4ddfd124203b4f1672001ac75d.jpg",
+                "https://i.pinimg.com/1200x/29/73/fa/2973fa17df4d05dea8d0d578f18f69ae.jpg", "https://i.pinimg.com/736x/f5/6e/b1/f56eb1feb5b9047141f25b463c0828b2.jpg", "https://i.pinimg.com/736x/1f/a2/8e/1fa28ed9bbc6cb9e8871cd98927ac330.jpg",
+                "https://i.pinimg.com/736x/63/1e/0e/631e0ece7325c60209251f116e7b5247.jpg", "https://i.pinimg.com/736x/56/82/aa/5682aa5a24759be6213263305a6ac1e9.jpg", "https://i.pinimg.com/736x/7c/c7/e0/7cc7e0aae6d747139e0443ee2df03351.jpg",
+                "https://i.pinimg.com/1200x/ca/39/54/ca39547ef26efa3701d74ec7faf3606d.jpg", "https://i.pinimg.com/736x/9f/ec/2e/9fec2e37db0f271fcfc97c0f57009e11.jpg", "https://i.pinimg.com/736x/9b/42/6c/9b426cb7a4af38122f869fad5917d605.jpg",
+                "https://i.pinimg.com/736x/21/2b/08/212b08ac30b52b26f56372081ffa52f9.jpg", "https://i.pinimg.com/736x/03/5e/97/035e972a39e97f6a692f842e79f252cc.jpg", "https://i.pinimg.com/1200x/ba/c7/90/bac790393a1a776bdee56f46d4c5577d.jpg",
+                "https://i.pinimg.com/1200x/fe/2d/b1/fe2db141be87b499839ab48242975954.jpg", "https://i.pinimg.com/736x/47/9f/5f/479f5f98c73c0a084c3299544276084d.jpg", "https://i.pinimg.com/736x/56/08/48/560848fd9d4ecfa8da8b2ff420d993a4.jpg",
+                "https://i.pinimg.com/736x/06/3c/6e/063c6e087105a00ff6be16adb0ab654f.jpg", "https://i.pinimg.com/736x/38/0f/bf/380fbfb7ffd5ac9da2f2af6f5b37a8ce.jpg", "https://i.pinimg.com/1200x/f9/5b/f8/f95bf8f12c7772e6436ae6b83315d609.jpg",
+                "https://i.pinimg.com/1200x/89/09/bb/8909bb9b9f8bd1f12e1fe06e2d8c1aff.jpg", "https://i.pinimg.com/736x/68/62/6a/68626a78c6645e5717d1b53ea5771cce.jpg", "https://i.pinimg.com/736x/15/fa/b3/15fab361e65415eea278fa06f8942796.jpg"
+            ];
+
+            // Course content broken into chunks
+            const courseChunks = [
+                `<h2>Essential Nutrients (1-3)</h2>
+                 <ol start="1">
+                    <li><h3>Eggs</h3><p><strong>Why:</strong> High in protein and Vitamin E. <strong>Benefit:</strong> Increases sperm count and motility.</p></li>
+                    <li><h3>Oysters</h3><p><strong>Why:</strong> Extremely rich in zinc. <strong>Benefit:</strong> Essential for testosterone and sperm production.</p></li>
+                    <li><h3>Walnuts</h3><p><strong>Why:</strong> Loaded with omega-3 fatty acids. <strong>Benefit:</strong> Improves sperm vitality, morphology, and motility.</p></li>
+                 </ol>`,
+                `<h2>Vitamins & Enzymes (4-6)</h2>
+                 <ol start="4">
+                    <li><h3>Spinach</h3><p><strong>Why:</strong> Rich in folate (Vitamin B9). <strong>Benefit:</strong> Helps in sperm formation and reduces DNA damage.</p></li>
+                    <li><h3>Bananas</h3><p><strong>Why:</strong> Contains bromelain enzyme & vitamins. <strong>Benefit:</strong> Regulates sex hormones and improves sperm health.</p></li>
+                    <li><h3>Dark Chocolate</h3><p><strong>Why:</strong> Has L-arginine and antioxidants. <strong>Benefit:</strong> Improves semen volume and sperm count (in moderation).</p></li>
+                 </ol>`,
+                `<h2>Minerals & Herbs (7-9)</h2>
+                 <ol start="7">
+                    <li><h3>Garlic</h3><p><strong>Why:</strong> Contains allicin and selenium. <strong>Benefit:</strong> Increases blood flow and boosts sperm motility.</p></li>
+                    <li><h3>Pumpkin Seeds</h3><p><strong>Why:</strong> High in zinc and magnesium. <strong>Benefit:</strong> Improves testosterone levels and sperm quality.</p></li>
+                    <li><h3>Ashwagandha</h3><p><strong>Why:</strong> Natural adaptogen herb. <strong>Benefit:</strong> Clinically shown to improve sperm count and testosterone.</p></li>
+                 </ol>`,
+                `<h2>Antioxidants & Boosters (10-12)</h2>
+                 <ol start="10">
+                    <li><h3>Pomegranates</h3><p><strong>Why:</strong> Packed with antioxidants. <strong>Benefit:</strong> Reduces oxidative stress, improves count and motility.</p></li>
+                    <li><h3>Carrots</h3><p><strong>Why:</strong> Rich in beta-carotene. <strong>Benefit:</strong> Improves sperm motility and production.</p></li>
+                    <li><h3>Maca Root</h3><p><strong>Why:</strong> Traditional fertility booster. <strong>Benefit:</strong> Improves libido, sperm volume, and motility.</p></li>
+                 </ol>`,
+                `<h2>Healthy Fats & More (13-15)</h2>
+                 <ol start="13">
+                    <li><h3>Salmon & Sardines</h3><p><strong>Why:</strong> High in omega-3s and Vitamin D. <strong>Benefit:</strong> Boosts testosterone and sperm count.</p></li>
+                    <li><h3>Avocados</h3><p><strong>Why:</strong> Contains Vitamin E, healthy fats, and zinc. <strong>Benefit:</strong> Improves sperm membrane health.</p></li>
+                    <li><h3>Tomatoes (cooked)</h3><p><strong>Why:</strong> High in lycopene. <strong>Benefit:</strong> Improves sperm count and structure.</p></li>
+                 </ol>`,
+                `<h2>🥤 Bonus: Fertility-Friendly Drinks</h2>
+                 <ul>
+                    <li><strong>Water:</strong> Keeps semen fluid healthy.</li>
+                    <li><strong>Green Tea:</strong> High in antioxidants (drink moderately).</li>
+                    <li><strong>Beetroot Juice:</strong> Enhances blood flow and endurance.</li>
+                    <li><strong>Super-Smoothies:</strong> Blend Maca, Spinach, Banana, and Nuts.</li>
+                 </ul>`,
+                 `<h2>❌ What to Avoid</h2>
+                 <p>For better sperm health, limit or avoid:</p>
+                 <ul>
+                    <li>Excessive Alcohol & Smoking</li>
+                    <li>Processed meats & Sugary drinks</li>
+                    <li>Excess soy products & BPA plastics</li>
+                 </ul>`
+            ];
+            
+            // --- DYNAMIC CONTENT CREATION ---
+            function createGallery() {
+                let courseIndex = 0;
+                imageUrls.forEach((url, index) => {
+                    const imgDiv = document.createElement('div');
+                    imgDiv.className = 'grid-item';
+                    const img = document.createElement('img');
+                    img.src = url;
+                    img.alt = `Gallery Photo ${index + 1}`;
+                    img.loading = 'lazy'; // Lazy Loading Images
+                    imgDiv.appendChild(img);
+                    galleryContainer.appendChild(imgDiv);
+
+                    // Intersperse a course chunk after every 3 photos
+                    if ((index + 1) % 3 === 0 && courseIndex < courseChunks.length) {
+                        const courseDiv = document.createElement('div');
+                        courseDiv.className = 'grid-item course-section';
+                        courseDiv.innerHTML = courseChunks[courseIndex];
+                        galleryContainer.appendChild(courseDiv);
+                        courseIndex++;
+                    }
+                });
+            }
+
+            // --- THEME TOGGLE ---
+            function applyTheme(theme) {
+                document.body.dataset.theme = theme;
+                themeIcon.textContent = theme === 'dark' ? '☀️' : '🌙';
+                localStorage.setItem('theme', theme);
+            }
+            themeToggle.addEventListener('click', () => {
+                const newTheme = document.body.dataset.theme === 'dark' ? 'light' : 'dark';
+                applyTheme(newTheme);
+            });
+
+            // --- LIGHTBOX ---
+            galleryContainer.addEventListener('click', (event) => {
+                if (event.target.tagName === 'IMG') {
+                    lightboxImage.src = event.target.src;
+                    lightbox.style.display = 'flex';
+                }
+            });
+            closeBtn.addEventListener('click', () => lightbox.style.display = 'none');
+            lightbox.addEventListener('click', (event) => {
+                if (event.target === lightbox) lightbox.style.display = 'none';
+            });
+
+            // --- INITIALIZATION ---
+            createGallery();
+            applyTheme(localStorage.getItem('theme') || 'light');
+        });
+    </script>
+</body>
+</html>
